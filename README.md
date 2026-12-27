@@ -1,3 +1,9 @@
+# XARION / enclave
+
+A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+
+---
+
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/enclave-logo-horizontal-darkbg.png">
